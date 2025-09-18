@@ -1,0 +1,106 @@
+{
+  "module_id": "MOD05",
+  "title": "Ética e Legalidade - O Guia da Conformidade",
+  "introduction": "À medida que a Inteligência Artificial se torna uma parte integral da educação, a responsabilidade de usá-la de forma ética e legal se torna ainda mais crítica. Este módulo aborda as diretrizes essenciais para garantir que o uso da IA na sala de aula respeite a privacidade dos alunos, combata o viés algorítmico e esteja em conformidade com as leis de proteção de dados, como a LGPD (Brasil) e a GDPR (Europa). O objetivo é capacitar o educador a ser um líder ético, capaz de usar a IA de forma segura, justa e transparente, protegendo os direitos e o bem-estar de seus alunos e da instituição.",
+  "content": [
+    {
+      "subtitle": "1. Proteção de Dados Pessoais: LGPD e GDPR",
+      "text": "A **Lei Geral de Proteção de Dados (LGPD)** no Brasil e a **General Data Protection Regulation (GDPR)** na Europa são referências globais para a proteção da privacidade. Na educação, isso significa que você deve:\n\n- **Consentimento e Propósito:** Sempre que usar uma ferramenta de IA que coleta dados dos alunos (ex: plataformas de tutoria adaptativa), certifique-se de que a instituição obteve o consentimento explícito dos pais ou responsáveis e que o propósito da coleta de dados é claro e legítimo.\n- **Anonimização e Pseudonimização:** Para proteger a identidade dos alunos, os dados devem ser anonimizados (tornando impossível identificar o indivíduo) ou pseudonimizados (substituindo identificadores diretos por pseudônimos). Nunca insira dados pessoais sensíveis de alunos (nomes completos, endereços, etc.) em ferramentas de IA de uso público.\n- **Direito ao Esquecimento:** As leis de proteção de dados garantem aos indivíduos o direito de solicitar a exclusão de seus dados pessoais. As escolas e plataformas de IA devem ter procedimentos claros para atender a essas solicitações. Eduque-se sobre a política de privacidade das plataformas que você usa.",
+      "sources": [
+        "Lei Geral de Proteção de Dados (LGPD) - Lei nº 13.709/2018 (Nacional)",
+        "General Data Protection Regulation (GDPR) - Regulation (EU) 2016/679 (Internacional)",
+        "Autoridade Nacional de Proteção de Dados (ANPD): 'Guia Orientativo sobre Tratamento de Dados Pessoais de Crianças e Adolescentes' (Nacional)",
+        "The Future of Privacy Forum (FPF): 'Student Privacy and AI' (Internacional)"
+      ]
+    },
+    {
+      "subtitle": "2. Viés Algorítmico e Equidade",
+      "text": "Os sistemas de IA são treinados com grandes volumes de dados, e se esses dados refletem vieses e preconceitos sociais (racismo, sexismo, etc.), a IA pode perpetuá-los ou até ampliá-los. O educador deve estar ciente desses riscos:\n\n- **Avaliação Crítica:** Analise criticamente os resultados de sistemas de IA, especialmente em avaliações de desempenho. Um sistema pode inadvertidamente penalizar grupos de alunos com base em fatores não relacionados ao aprendizado, como sotaque ou dialeto.\n- **Diversidade de Dados:** Ao usar ou desenvolver ferramentas, defenda a inclusão de conjuntos de dados diversos e representativos para mitigar o viés. Discuta com os alunos o conceito de viés e como ele pode ser introduzido na tecnologia, usando exemplos práticos para desenvolver o senso crítico deles em relação a ferramentas digitais.",
+      "sources": [
+        "UNESCO: 'Guidance for generative AI in education and research' - Capítulo sobre Ética e Vieses (Internacional)",
+        "Brookings Institute: 'AI and the future of education' (Internacional)",
+        "Instituto Tecnologia e Sociedade do Rio (ITS): 'Viés Algorítmico: o que é e como mitigar' (Nacional)",
+        "Centro de Estudos e Pesquisas em Educação, Cultura e Ação Comunitária (CENPEC): 'Equidade e tecnologia na educação' (Nacional)"
+      ]
+    },
+    {
+      "subtitle": "3. Direitos Autorais, Plágio e a IA Generativa",
+      "text": "A IA generativa levanta questões complexas sobre plágio e direitos autorais. Afinal, quem é o 'autor' de um texto ou uma imagem gerada por uma máquina? As diretrizes da UNESCO e de outras instituições recomendam:\n\n- **Criação Humana em Primeiro Lugar:** A IA deve ser usada como uma ferramenta de apoio, não como substituto para a criatividade e o trabalho do aluno. Crie atividades que exijam que os alunos transformem o conteúdo gerado pela IA, adicionando sua voz, suas ideias e sua análise crítica.\n- **Transparência e Citação:** Peça aos alunos que **citem o uso da IA** em seus trabalhos, como fariam com qualquer outra fonte. Isso fomenta a honestidade acadêmica e a transparência. Por exemplo, um aluno pode incluir uma nota de rodapé: 'O rascunho inicial deste ensaio foi gerado com o ChatGPT e subsequentemente editado e expandido pelo autor.'",
+      "sources": [
+        "UNESCO: 'AI and Education: A Policy-Maker’s Guide' (Internacional)",
+        "International Society for Technology in Education (ISTE): 'Academic integrity in the age of AI' (Internacional)",
+        "Ministério da Cultura (MinC) do Brasil: 'Direito Autoral na Era Digital' (Nacional)",
+        "Universidade de São Paulo (USP) - NUPPs: 'Propriedade Intelectual e IA' (Nacional)"
+      ]
+    },
+    {
+      "subtitle": "4. Governança e Regulamentação: O Guia para Instituições de Ensino",
+      "text": "As instituições de ensino precisam desenvolver políticas claras sobre o uso da IA. A ausência de diretrizes pode levar a confusão e a riscos legais. É vital que as escolas criem um 'Código de Conduta para o Uso de IA', definindo o que é aceitável, o que é plágio e quais são as responsabilidades dos professores e alunos. A regulamentação, como o AI Act da União Europeia, também está a caminho, e as instituições devem se preparar para novas exigências. A colaboração entre educadores, administradores e especialistas em tecnologia é crucial para criar um ambiente onde a IA seja usada de forma segura, justa e transparente.",
+      "sources": [
+        "European Commission: 'Artificial Intelligence Act' (Internacional)",
+        "Council of Europe: 'AI and education guidelines' (Internacional)",
+        "Câmara dos Deputados do Brasil: 'PL 2338/2023 - Marco Legal da Inteligência Artificial' (Nacional)",
+        "Conselho Nacional de Educação (CNE): 'Diretrizes para o uso da IA na educação básica' (Nacional)"
+      ]
+    }
+  ],
+  "practical_activities": [
+    "Crie uma simulação de sala de aula. Apresente aos alunos um cenário onde um colega usa a IA para gerar um texto sem citar a fonte. Peça aos alunos para discutir as implicações éticas e acadêmicas, com base nas diretrizes de plágio e transparência. Em seguida, peça que eles criem um 'código de conduta' para o uso da IA na sala de aula.",
+    "Pesquise a política de privacidade de uma ferramenta de IA que você usa em sua aula (ex: uma ferramenta de tradução ou um assistente de escrita). Identifique quais dados ela coleta e como ela os utiliza. Escreva um breve resumo para compartilhar com seus colegas e alunos, destacando os pontos mais importantes relacionados à proteção de dados."
+  ],
+  "quiz": {
+    "title": "Quiz de Ética e Legalidade",
+    "questions": [
+      {
+        "question": "De acordo com a LGPD e a GDPR, qual é a melhor prática para proteger os dados pessoais dos alunos ao usar IA?",
+        "options": [
+          "Coletar o máximo de dados possível, pois é útil para a IA.",
+          "Inserir todos os dados pessoais dos alunos em qualquer plataforma de IA.",
+          "Garantir que a instituição obteve consentimento e que os dados são anonimizados ou pseudonimizados.",
+          "Ocultar as políticas de privacidade da plataforma dos alunos."
+        ],
+        "correct": 2,
+        "explanation": "A resposta correta é a C. O consentimento explícito e a anonimização de dados são princípios fundamentais da LGPD e da GDPR, garantindo a privacidade e a segurança das informações dos alunos."
+      },
+      {
+        "question": "O que é 'viés algorítmico' no contexto da IA na educação?",
+        "options": [
+          "É o uso de IA apenas para disciplinas de exatas.",
+          "É quando um algoritmo tem uma preferência por um tipo de dado específico.",
+          "É quando um sistema de IA reproduz preconceitos e discriminações presentes nos dados com os quais foi treinado.",
+          "É a capacidade da IA de fazer escolhas éticas e justas por conta própria."
+        ],
+        "correct": 2,
+        "explanation": "A resposta correta é a C. O viés algorítmico ocorre quando a IA perpetua preconceitos existentes nos dados de treinamento, resultando em resultados injustos ou discriminatórios, por exemplo, ao avaliar o desempenho de certos grupos de alunos."
+      },
+      {
+        "question": "Para evitar plágio ao usar IA, qual estratégia é recomendada pela UNESCO?",
+        "options": [
+          "Ignorar o uso da IA e não mencioná-la no trabalho.",
+          "Pedir que a IA escreva o trabalho e não o altere.",
+          "Fazer o trabalho manualmente e não usar IA em nenhuma etapa.",
+          "Usar a IA como ferramenta de apoio e citar sua contribuição de forma transparente."
+        ],
+        "correct": 3,
+        "explanation": "A resposta correta é a D. A transparência é fundamental. O educador deve orientar os alunos a usarem a IA como uma ferramenta de apoio e a citar seu uso, promovendo a honestidade acadêmica e o reconhecimento do trabalho humano de edição e refinamento."
+      },
+      {
+        "question": "Um educador precisa de uma ferramenta de IA para ajudar na correção de trabalhos de casa. Qual a principal questão ética que ele deve considerar antes de escolher a ferramenta?",
+        "options": [
+          "O preço da ferramenta.",
+          "A cor da interface do usuário.",
+          "Como a ferramenta protege a privacidade dos alunos.",
+          "A popularidade da ferramenta nas redes sociais."
+        ],
+        "correct": 2,
+        "explanation": "A resposta correta é a C. A principal preocupação ética e legal é a segurança e a privacidade dos dados dos alunos, assegurando que a ferramenta esteja em conformidade com as leis de proteção de dados e que as informações sensíveis não sejam expostas ou usadas de forma indevida."
+      }
+    ]
+  },
+  "nextStep": {
+    "title": "Parabéns! Você Concluiu este Módulo!",
+    "text": "Continue sua jornada e aprofunde seus conhecimentos no próximo tema da série.",
+    "linkText": "Clique aqui para o Próximo Módulo",
+    "linkHref": "/lesson/proximo-modulo"
+  }
+}

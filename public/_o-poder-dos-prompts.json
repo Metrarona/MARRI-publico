@@ -1,0 +1,106 @@
+{
+  "module_id": "MOD04",
+  "title": "O Poder dos Prompts - Falando a Língua da IA",
+  "introduction": "A qualidade da resposta da Inteligência Artificial é diretamente proporcional à qualidade do comando que você fornece. Este módulo é dedicado à arte e à ciência de criar 'prompts' eficazes. Você aprenderá a estruturar comandos claros, específicos e contextuais para obter resultados precisos e úteis de ferramentas como o ChatGPT e o Midjourney. Dominar a linguagem dos prompts não é apenas uma habilidade técnica, é uma competência pedagógica que permite ao educador e aos alunos interagirem de forma mais intencional e produtiva com a IA, transformando-a de uma ferramenta genérica em um assistente pessoal altamente especializado.",
+  "content": [
+    {
+      "subtitle": "1. Anatomia de um Prompt Eficaz: O Básico",
+      "text": "Um prompt bem-sucedido tem três elementos essenciais:\n\n1.  **Instrução Clara e Direta:** Diga exatamente o que você quer que a IA faça. Evite ambiguidades. Em vez de 'fale sobre a Revolução Industrial', diga 'escreva um parágrafo introdutório sobre as causas da Revolução Industrial, focado na transição da manufatura para a indústria, para alunos do ensino fundamental'.\n2.  **Contexto e Papel:** Forneça à IA um contexto e atribua a ela um papel. Ex: 'Você é um professor de história. Crie um resumo de 200 palavras sobre a biografia de Dom Pedro II, destacando seu papel na abolição da escravatura, para alunos do 7º ano'.\n3.  **Restrições e Formato:** Especifique o formato desejado (lista, parágrafo, tabela, código, etc.) e quaisquer restrições de comprimento ou estilo. Ex: 'Liste 5 fatos curiosos sobre o sistema solar em formato de tópicos, usando uma linguagem divertida para crianças de 8 anos.'",
+      "sources": [
+        "OpenAI: 'Prompt engineering best practices' (Internacional)",
+        "Google AI: 'The art of prompt engineering' (Internacional)",
+        "Portal Inovação na Educação (UFRJ): 'Engenharia de Prompt para Educadores' (Nacional)",
+        "Centro de Inovação para a Educação Brasileira (CIEB): 'IA na Educação: Prompts para sala de aula' (Nacional)"
+      ]
+    },
+    {
+      "subtitle": "2. Técnicas Avançadas de Prompt para Educadores",
+      "text": "Leve seus prompts para o próximo nível com estas técnicas:\n\n- **Prompt em Cadeia (Chain-of-Thought):** Peça à IA para 'pensar' passo a passo. Ex: 'Explique o processo de fotossíntese. Primeiro, liste os ingredientes necessários. Segundo, descreva cada fase do processo. Terceiro, explique o produto final. Responda como se fosse para um aluno do 5º ano.' Essa técnica melhora a qualidade e a lógica da resposta.\n- **Prompt de Zero-Shot e Few-Shot:** O 'zero-shot' é quando você dá a instrução sem exemplos. O 'few-shot' é quando você fornece alguns exemplos para a IA seguir. Ex: 'Zero-shot: Crie 3 questões de múltipla escolha sobre a Guerra Fria.' 'Few-shot: A seguir, você terá exemplos de perguntas. **Exemplo 1:** Pergunta: O que é um 'buraco negro'? Resposta: ... Agora, crie uma pergunta similar sobre 'estrelas de nêutrons'.' O 'few-shot' é ideal para garantir que a IA siga um formato específico que você deseja.",
+      "sources": [
+        "Google AI Blog: 'Chain of thought prompting' (Internacional)",
+        "Stanford University: 'Prompting techniques for large language models' (Internacional)",
+        "Instituto Tecnologia e Sociedade do Rio (ITS): 'O que é Prompt Engineering?' (Nacional)",
+        "Núcleo de Computação Eletrônica (UFRJ): 'Modelos de Linguagem e Aplicações' (Nacional)"
+      ]
+    },
+    {
+      "subtitle": "3. Prompts para Imagens e Outras Mídias",
+      "text": "Prompts para IA de imagem (como o Midjourney) requerem uma linguagem diferente:\n\n- **Detalhes Visuais:** Descreva o assunto principal, o estilo artístico (ex: 'pintura a óleo', 'fotografia macro', 'estilo anime'), a iluminação, o ângulo da câmera e as cores. Ex: 'Uma sala de aula futurista, com mesas flutuantes e robôs-assistentes, no estilo de arte de 'O Guia do Mochileiro das Galáxias', com cores pastel e iluminação suave.'\n- **Negativos:** Use 'negativos' para dizer o que você não quer. Ex: 'Uma cidade movimentada em estilo 'cyberpunk', com chuva e néon, --ar 16:9 --não carros voadores'. O '--não' (ou `--no`) é uma instrução para excluir um elemento. Essa técnica permite um controle mais preciso sobre a imagem gerada.",
+      "sources": [
+        "Midjourney: 'Official documentation and prompting tips' (Internacional)",
+        "DALL-E: 'Prompting for image generation' (Internacional)",
+        "Portal da Inovação do MEC: 'Tecnologias de Geração de Imagens e a Educação' (Nacional)",
+        "Instituto de Matemática e Estatística (IME-USP): 'IA Generativa e Criatividade' (Nacional)"
+      ]
+    },
+    {
+      "subtitle": "4. O Poder dos Prompts na Sala de Aula",
+      "text": "O domínio dos prompts não é apenas uma habilidade técnica; é uma habilidade pedagógica que capacita o educador a liderar a interação com a IA na sala de aula. Ao ensinar os alunos a criar prompts eficazes, você os está capacitando a serem pesquisadores, criadores de conteúdo e solucionadores de problemas. Por exemplo, em uma aula de história, em vez de apenas pedir um resumo, o professor pode instruir os alunos a 'criar um prompt para a IA gerar um diálogo entre dois personagens históricos sobre um evento específico'. Isso muda o foco da memorização para a contextualização e a análise, estimulando o pensamento crítico e a criatividade.",
+      "sources": [
+        "UNESCO: 'Guidance for generative AI in education and research' (Internacional)",
+        "Edutopia: 'The power of prompting' (Internacional)",
+        "Revista Brasileira de Informática na Educação (RBIE): 'A Engenharia de Prompt como Prática Pedagógica' (Nacional)",
+        "Fundação Lemann: 'O Papel do Professor na Era da IA' (Nacional)"
+      ]
+    }
+  ],
+  "practical_activities": [
+    "Escolha um tópico complexo que você precisa explicar aos seus alunos. Crie três prompts diferentes para uma IA generativa de texto (ex: ChatGPT), cada um usando uma técnica diferente (básico, com papel e com prompt em cadeia). Compare os resultados e identifique qual foi o mais eficaz para o seu objetivo.",
+    "Crie um prompt para gerar uma imagem para sua próxima aula de história. O prompt deve descrever o estilo artístico, a época, os personagens, a iluminação e as cores. Inclua um 'negativo' para excluir um elemento indesejado. Utilize uma ferramenta como o DALL-E ou o Midjourney e analise o resultado."
+  ],
+  "quiz": {
+    "title": "Quiz sobre o Poder dos Prompts",
+    "questions": [
+      {
+        "question": "Qual dos seguintes prompts é mais eficaz para a IA de texto?",
+        "options": [
+          "Fale sobre o Brasil.",
+          "Escreva um resumo.",
+          "Atue como um historiador e crie um resumo de 150 palavras sobre a Inconfidência Mineira, destacando as figuras centrais e suas motivações.",
+          "Me dê uma lista de coisas."
+        ],
+        "correct": 2,
+        "explanation": "A resposta correta é a C. O prompt é o mais eficaz porque atribui um papel ('historiador'), especifica o formato e o comprimento ('resumo de 150 palavras') e delimita o tópico de forma clara, garantindo um resultado preciso e útil."
+      },
+      {
+        "question": "O que a técnica de 'prompt em cadeia' (Chain-of-Thought) busca alcançar?",
+        "options": [
+          "Aumentar a velocidade de processamento da IA.",
+          "Garantir que a IA 'pense' e explique o processo passo a passo, melhorando a lógica da resposta.",
+          "Diminuir o custo de uso da IA.",
+          "Tornar o prompt mais curto."
+        ],
+        "correct": 1,
+        "explanation": "A resposta correta é a B. A técnica de 'prompt em cadeia' instrui a IA a detalhar seu raciocínio, resultando em respostas mais estruturadas, lógicas e completas, ideal para explicações de conceitos complexos."
+      },
+      {
+        "question": "Para que serve a instrução '--no' (ou '--não') em um prompt para IA de imagem?",
+        "options": [
+          "Para negar a criação da imagem.",
+          "Para indicar que a imagem deve ser gerada em preto e branco.",
+          "Para excluir um elemento específico que você não quer na imagem.",
+          "Para solicitar uma imagem em alta resolução."
+        ],
+        "correct": 2,
+        "explanation": "A resposta correta é a C. O 'prompt negativo' é uma ferramenta poderosa para refinar a imagem gerada, permitindo que você remova elementos indesejados e tenha um controle maior sobre o resultado final."
+      },
+      {
+        "question": "O que é um 'prompt de zero-shot'?",
+        "options": [
+          "É um prompt que não tem texto.",
+          "É um prompt que fornece apenas exemplos, sem instruções diretas.",
+          "É um prompt que dá uma instrução direta sem fornecer nenhum exemplo de como a resposta deve ser.",
+          "É um prompt que só pode ser usado uma vez."
+        ],
+        "correct": 2,
+        "explanation": "A resposta correta é a C. Em um 'prompt de zero-shot', você dá a instrução e espera que a IA a compreenda e a execute sem a necessidade de exemplos adicionais para guiar o formato ou o estilo da resposta."
+      }
+    ]
+  },
+  "nextStep": {
+    "title": "Parabéns! Você Concluiu este Módulo!",
+    "text": "Continue sua jornada e aprofunde seus conhecimentos no próximo tema da série.",
+    "linkText": "Clique aqui para o Próximo Módulo",
+    "linkHref": "/lesson/proximo-modulo"
+  }
+}

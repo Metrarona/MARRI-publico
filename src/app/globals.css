@@ -25,3 +25,25 @@ body {
     )
     rgb(var(--background-start-rgb));
 }
+
+.learning-path-container {
+  position: relative;
+  /* Cria o "caminho" principal */
+  --path-color: #6366f1; /* Cor para a linha do caminho */
+}
+
+.learning-path-item {
+  position: relative;
+}
+
+.learning-path-item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  /* Define a largura e altura da linha de conexão */
+  width: 100px;
+  height: 2px;
+  background-color: var(--path-color);
+  transform: translateY(-50%);
+}

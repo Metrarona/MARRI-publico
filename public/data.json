@@ -1,0 +1,10 @@
+[
+  { "id": "fundamentos-ia-educacao", "title": "Módulo 1: Fundamentos da IA na Educação", "description": "Comece sua jornada aqui. Entenda o que é IA e como ela se aplica à educação." },
+  { "id": "o-poder-dos-prompts", "title": "Módulo 2: O Poder dos Prompts", "description": "Aprenda a arte de criar prompts eficazes para obter os melhores resultados da IA." },
+  { "id": "da-teoria-a-pratica", "title": "Módulo 3: Da Teoria à Prática", "description": "Aplique seus conhecimentos em cenários práticos e estudos de caso." },
+  { "id": "kit-ferramentas-educador", "title": "Módulo 4: Kit de Ferramentas do Educador", "description": "Descubra as melhores ferramentas de IA para planejamento de aulas, avaliação e mais." },
+  { "id": "ia-criacao-conteudo-avancado", "title": "Módulo 5: IA na Criação de Conteúdo Avançado", "description": "Vá além do básico e crie conteúdo educacional rico e interativo com IA." },
+  { "id": "desafios-e-solucoes", "title": "Módulo 6: Desafios e Soluções", "description": "Enfrente os desafios comuns do uso de IA na sala de aula e encontre soluções." },
+  { "id": "etica-e-legalidade", "title": "Módulo 7: Ética e Legalidade", "description": "Navegue pelas importantes questões éticas e legais do uso de IA na educação." },
+  { "id": "o-futuro-da-educacao-com-ia", "title": "Módulo 8: O Futuro da Educação com IA", "description": "Explore as tendências emergentes e o futuro da educação com a IA." }
+]
